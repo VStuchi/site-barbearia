@@ -1,0 +1,9 @@
+{
+  "name": "Sharp",
+  "description": "A multi-tenant SaaS platform for barbershop management featuring scheduling, product sales, and admin dashboards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
